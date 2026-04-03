@@ -1,0 +1,22 @@
+# .NET / F# build artifacts
+bin/
+obj/
+out/
+TestResults/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+# IDE / editor metadata
+.vs/
+.idea/
+.vscode/
+# F# tool / REPL artifacts
+.ionide/
+*.pdb
+# Logs
+*.log
+# OS noise
+.DS_Store
+Thumbs.db
