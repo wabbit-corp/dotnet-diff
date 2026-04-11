@@ -1,22 +1,29 @@
-# .NET / F# build artifacts
-bin/
-obj/
-out/
-TestResults/
-*.user
-*.suo
-*.userosscache
-*.sln.docstates
-*.userprefs
-# IDE / editor metadata
-.vs/
-.idea/
-.vscode/
-# F# tool / REPL artifacts
-.ionide/
-*.pdb
-# Logs
-*.log
-# OS noise
 .DS_Store
 Thumbs.db
+
+# Temporary scratch space
+/tmp/
+/.tmp/
+/tmp-*/
+/tmp_*/
+/tmp.*/
+/.tmp-*/
+/.tmp_*/
+/.tmp.*/
+tmp-*
+tmp_*
+tmp.*
+.tmp-*
+.tmp_*
+.tmp.*
+*.bak
+
+# .NET
+**/bin/
+**/obj/
+**/TestResults/
+**/*.rsuser
+**/*.user
+**/*.suo
+.vs/
+artifacts/
